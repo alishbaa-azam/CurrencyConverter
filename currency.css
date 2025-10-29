@@ -1,0 +1,69 @@
+body{
+        display: flex;
+    flex-direction:row;
+    background-color: blueviolet;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    background-color: aliceblue;
+    padding:5%;
+
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.logo img{
+ width: 100px;
+ padding:0% 30%;
+}
+input{
+    width:92%;
+    border:none;
+    border-bottom: 1px solid blueviolet;
+    padding: 10px;
+}
+
+
+.dropdown{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap:10%;
+}
+select{
+    width: 100%;
+    padding: 10px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 10px;
+
+}
+option{
+    background-color: white;
+    color: blueviolet;
+}
+
+#convert{
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    background-color: blueviolet;
+    color: white;   
+    border: none;
+    border-radius: 10px;
+}
+
+#result{
+    text-align: center;
+    background-color: plum;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 10px;
+
+}
